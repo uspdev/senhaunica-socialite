@@ -67,6 +67,7 @@ class SenhaunicaServiceProvider extends ServiceProvider
             $this->publishes([
                 __DIR__ . '/../database/migrations/update_senhaunica_users_table.php.stub' => $this->getMigrationFilename('update_senhaunica_users_table.php'),
                 __DIR__ . '/../database/migrations/alter_senhaunica_users_table.php.stub' => $this->getMigrationFilename('alter_senhaunica_users_table.php'),
+                __DIR__ . '/../database/migrations/make_codpes_nullable_users_table.php.stub' => $this->getMigrationFilename('make_codpes_nullable_users_table.php'),
             ], 'migrations');
         }
 
