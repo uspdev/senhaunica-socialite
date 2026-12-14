@@ -69,6 +69,9 @@ class Server extends BaseServer
         $user->emailUsp            = $data['emailUspUsuario'];
         $user->emailAlternativo    = $data['emailAlternativoUsuario'];
         $user->telefone            = $data['numeroTelefoneFormatado'];
+
+        // Campo necessário para assinatura no ValidaDoc
+        session()->put('oauth_wsuserid', $data['wsuserid']);
         /*
         *    Dentro do Vinculo terão as seguintes informações
         *    'tipoVinculo'
